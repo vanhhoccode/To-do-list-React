@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "taskName": "Tập thể dục",
+      "category": "Công việc",
+      "deadline": "2025-10-15T15:49",
+      "completed": false,
+      "important": false
+    },
+    {
+      "id": "2",
+      "taskName": "làm nốt cái thanh hambuger",
+      "category": "Học tập",
+      "deadline": "",
+      "completed": false,
+      "important": false
+    },
+    {
+      "id": "3",
+      "taskName": "đi mua nước",
+      "category": "Học tập",
+      "deadline": "2025-10-14T17:23",
+      "completed": false,
+      "important": false
+    }
+  ]
+}
